@@ -1,0 +1,12 @@
+@'
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.log
+.vscode/
+.pytest_cache/
+artifacts/
+'@ | Set-Content .gitignore
