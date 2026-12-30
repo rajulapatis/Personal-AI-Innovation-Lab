@@ -1,12 +1,25 @@
-@'
+# Python cache
 __pycache__/
 *.pyc
+
+# Virtual environments
 .venv/
 venv/
+
+# Environment variables and secrets
 .env
 .env.*
+
+# Log files
 *.log
+
+# VS Code settings
 .vscode/
+
+# Testing
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Generated artifacts
 artifacts/
-'@ | Set-Content .gitignore
